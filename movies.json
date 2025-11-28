@@ -1,0 +1,40 @@
+{
+  "movies": [
+    {
+      "id": "2",
+      "title": "Pulp Fiction",
+      "genre": "Crime",
+      "year": 1994
+    },
+    {
+      "id": "3",
+      "title": "Dune",
+      "genre": "Sci-Fi",
+      "year": 2021
+    },
+    {
+      "id": "5",
+      "title": "Pulpppppppppppp",
+      "genre": "Comedy",
+      "year": 1994
+    },
+    {
+      "id": "6",
+      "title": "ligeon",
+      "genre": "Sci-Fi",
+      "year": 2021
+    },
+    {
+      "id": "9353",
+      "title": "cocacola tu",
+      "genre": "action",
+      "year": 2000
+    },
+    {
+      "id": "b2ec",
+      "title": "inception",
+      "genre": "horror",
+      "year": 2000
+    }
+  ]
+}
